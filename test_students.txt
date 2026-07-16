@@ -1,0 +1,13 @@
+Sample Test Data
+
+Student 1
+Name: rutuja
+Math: 80
+Science: 83
+English: 92
+
+Student 2
+Name: bhavar
+Math: 83
+Science: 92
+English: 89
